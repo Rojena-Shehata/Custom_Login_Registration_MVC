@@ -1,0 +1,22 @@
+﻿.account_container {
+    background-image:url('../images//backgrount.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat:repeat-y;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:2rem 0;
+}
+.account_box {
+    background-color: #F8FAFC;
+    padding: 30px;
+    border-radius: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 0 10px rgba(10, 34, 70,.03);
+    max-width: 500px;
+    width: 100%;
+    opacity: 0.9;
+    height: auto;
+}
